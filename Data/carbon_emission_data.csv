@@ -1,0 +1,21 @@
+Country,Industry,Energy_Consumption (kWh),Transportation_Emission (tons),Manufacturing_Emission (tons),Renewable_Usage (%),Year,Carbon_Footprint (tons)
+USA,Tech,52000,2100,3100,30,2023,4800
+India,Textile,34000,1300,2400,20,2023,3700
+Germany,Automobile,61000,2500,3500,45,2023,4200
+China,Manufacturing,75000,3000,4200,25,2023,5900
+Brazil,Agriculture,29000,1100,1800,60,2023,2500
+UK,Energy,40000,1800,2700,55,2023,3200
+France,Construction,45000,1900,2800,40,2023,3600
+Japan,Electronics,67000,2600,3700,50,2023,4300
+Canada,Mining,58000,2200,3300,35,2023,4100
+Australia,Oil & Gas,72000,2800,4000,20,2023,5900
+Italy,Food,37000,1600,2600,45,2023,3100
+Russia,Heavy Industry,80000,3200,4800,15,2023,6400
+Spain,Renewables,39000,1700,2500,65,2023,2800
+South Korea,Technology,64000,2400,3600,50,2023,4200
+Mexico,Manufacturing,55000,2000,3100,30,2023,4100
+South Africa,Mining,60000,2300,3500,25,2023,4600
+Norway,Energy,35000,1200,2000,80,2023,2300
+Singapore,Technology,48000,1800,2800,55,2023,3300
+Sweden,Renewables,31000,1000,1800,85,2023,2200
+UAE,Oil & Gas,79000,3300,4500,10,2023,6700
